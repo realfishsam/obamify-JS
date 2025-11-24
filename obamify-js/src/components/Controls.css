@@ -1,0 +1,53 @@
+.controls {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+    max-width: 300px;
+}
+
+.controls h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.controls label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.controls input[type="range"] {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.controls select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.controls button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.controls button:hover {
+    background: #0056b3;
+}
+
